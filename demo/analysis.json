@@ -1,0 +1,66 @@
+{
+  "engine": "offline-rules-v0.1",
+  "status": "needs_human_review",
+  "roles": [
+    {
+      "name": "林舟",
+      "dialogue_count": 2,
+      "scenes": [
+        1,
+        2
+      ],
+      "evidence": [
+        {
+          "line": 3,
+          "text": "林舟：这段声音，是从明天传来的吗？"
+        },
+        {
+          "line": 8,
+          "text": "林舟：那就再听一次。"
+        }
+      ]
+    },
+    {
+      "name": "乔月",
+      "dialogue_count": 2,
+      "scenes": [
+        1,
+        2
+      ],
+      "evidence": [
+        {
+          "line": 4,
+          "text": "乔月：先别关掉。听雨停下的那一秒。"
+        },
+        {
+          "line": 7,
+          "text": "乔月：有些答案，需要等城市醒来。"
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "number": 1,
+      "heading": "场景 1：内景，旧收音机修理店，雨夜。",
+      "source_line": 2,
+      "characters": [
+        "林舟",
+        "乔月"
+      ]
+    },
+    {
+      "number": 2,
+      "heading": "场景 2：外景，店门前，黎明。",
+      "source_line": 6,
+      "characters": [
+        "乔月",
+        "林舟"
+      ]
+    }
+  ],
+  "limitations": [
+    "只识别 场景 N：、SCENE N:、INT.、EXT. 场景行及 姓名：对白。",
+    "不推断年龄、性别、族裔、心理或预算；纯动作角色可能遗漏；请人工确认角色需求。"
+  ]
+}

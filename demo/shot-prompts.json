@@ -1,0 +1,18 @@
+[
+  {
+    "actor_id": "lin-zhou",
+    "identity_lock": "5822e3d187aa11c8",
+    "positive": "Original fictional adult character: 林舟 / Lin Zhou | Age: 29 | Identity: {\"face\": \"长椭圆脸，平直眉，左颊浅酒窝\", \"hair\": \"黑色短发，向右自然分缝\", \"eyes\": \"深棕色杏眼\", \"build\": \"中等身高，清瘦肩线\", \"distinctive_features\": \"右眉尾一小颗痣\"} | Wardrobe: 灰绿色帆布外套、米色圆领衫、深灰长裤 | Performance: {\"personality\": \"克制、敏锐，遇到旧物时流露好奇\", \"voice\": \"中低音，语速平缓\", \"movement\": \"动作简洁，思考时轻触袖口\", \"background\": \"修复旧收音机的城市档案员\"} | Scene: 雨夜的旧收音机修理店 | Shot: cinematic medium shot | Emotion: curious | Preserve all identity anchors across shots.",
+    "negative": "不可改变右眉尾的痣; 不可改变发缝方向; 不可增加品牌标识",
+    "status": "prompt_only",
+    "limitation": "Text anchors guide generation but do not guarantee visual consistency."
+  },
+  {
+    "actor_id": "qiao-yue",
+    "identity_lock": "68968475ddce64bb",
+    "positive": "Original fictional adult character: 乔月 / Qiao Yue | Age: 34 | Identity: {\"face\": \"方圆脸，清晰下颌，浓眉\", \"hair\": \"深棕齐肩卷发，中分\", \"eyes\": \"深棕圆眼\", \"build\": \"高挑，挺直肩背\", \"distinctive_features\": \"左耳单枚银色圆耳钉\"} | Wardrobe: 酒红针织衫、炭灰工装裤 | Performance: {\"personality\": \"果断、温和，善于倾听\", \"voice\": \"清晰中音，停顿自然\", \"movement\": \"步伐稳定，讲话时手势少\", \"background\": \"经营深夜修理店的声音收藏者\"} | Scene: 雨夜的旧收音机修理店 | Shot: cinematic medium shot | Emotion: curious | Preserve all identity anchors across shots.",
+    "negative": "不可改变耳钉所在侧; 保持齐肩卷发; 不可增加品牌标识",
+    "status": "prompt_only",
+    "limitation": "Text anchors guide generation but do not guarantee visual consistency."
+  }
+]

@@ -6,6 +6,8 @@
 
 From a script to structured character dossiers, shot prompts and a printable Casting Book. Runs offline with Python's standard library. No API key, runtime dependencies or paid calls. Independently implemented; no source code or assets from the referenced product are included.
 
+**Verified 2026-12-18:** 12/12 Python tests passed, the simulated UI state test passed, and all four CLI demo outputs matched published files byte-for-byte. [Reproducibility record](docs/verification-2026-12-18.md) · [Demo artifacts](demo/)
+
 ## 立即运行 / Quick start
 
 安装 Python 3.9 或更高版本。在解压后的项目目录打开终端：

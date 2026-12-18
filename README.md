@@ -1,5 +1,9 @@
 # RILIUM Cast v0.1.1
 
+[![Cast checks](https://github.com/Ladyriley/rilium-cast/actions/workflows/cast-checks.yml/badge.svg?branch=main)](https://github.com/Ladyriley/rilium-cast/actions/workflows/cast-checks.yml) · [MIT License](LICENSE)
+
+**[Inspect live example](https://ladyriley.github.io/riley-archive-of-becoming/experiences/rilium-cast/casting-book.html) · [Download source ZIP](https://github.com/Ladyriley/rilium-cast/archive/refs/heads/main.zip) · [Report a bug](https://github.com/Ladyriley/rilium-cast/issues/new/choose) · [Contribute](CONTRIBUTING.md)**
+
 **原创虚拟演员资产工作台 / Original fictional cast workspace**
 
 从剧本到可复用的角色档案、镜头提示词和 Casting Book。免费离线，Python 标准库实现，无 API Key、无运行依赖、无付费调用。独立原创实现，不包含任何参考产品源码、素材或私有工作流。
@@ -10,7 +14,14 @@ From a script to structured character dossiers, shot prompts and a printable Cas
 
 ## 立即运行 / Quick start
 
-安装 Python 3.9 或更高版本。在解压后的项目目录打开终端：
+安装 Python 3.9 或更高版本（自动化检查使用 GitHub 的 Linux runner，其他环境尚未全面验证）。下载上面的 ZIP 并解压，或者执行以下命令获取源码：
+
+```sh
+git clone https://github.com/Ladyriley/rilium-cast.git
+cd rilium-cast
+```
+
+在项目根目录打开终端：
 
 ```sh
 python3 -m rilium_cast serve
@@ -81,6 +92,24 @@ python3 -m venv .venv
 ```
 
 Windows 使用 `.venv\Scripts\python`。可选安装需要本机已有 setuptools ≥40.8 和 wheel；缺少构建工具时 pip 可能需要联网获取。零依赖离线承诺指上述源码运行方式。
+
+## Continuous verification / 持续集成
+
+The [Cast checks workflow](.github/workflows/cast-checks.yml) runs the Python tests, simulated UI state checks and a byte-for-byte comparison of the four regenerated demo outputs on a Linux runner for changes to `main` and pull requests targeting it. It uses read-only repository access and no image-generation backend or paid API.
+
+Run the same verification locally from the project root (Python 3 and Node.js required for development tests):
+
+```sh
+python3 -m unittest discover -s tests -v
+node tests/test_ui.cjs
+python3 -m rilium_cast demo --out demo-verified
+```
+
+Compare the generated `demo-verified/` contents with `demo/`. CI checks deterministic output, not visual quality or cross-platform user experience.
+
+## Feedback and contributions / 反馈与贡献
+
+If you're a filmmaker, writer, prompt designer or developer, try the example before reporting a problem. Useful feedback includes a missing script format, a reproducible continuity mismatch or an accessibility issue. [Open an issue](https://github.com/Ladyriley/rilium-cast/issues/new/choose) or read the [contributor guide](CONTRIBUTING.md) for small tasks and local checks. Please use fictional non-sensitive scripts and characters in public reports. If the tool helps your work, starring it is a welcome but optional way to support it.
 
 ## 文件结构 / Project map
 

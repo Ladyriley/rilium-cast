@@ -6,7 +6,7 @@
 
 From a script to structured character dossiers, shot prompts and a printable Casting Book. Runs offline with Python's standard library. No API key, runtime dependencies or paid calls. Independently implemented; no source code or assets from the referenced product are included.
 
-**Verified 2026-12-18:** 12/12 Python tests passed, the simulated UI state test passed, and all four CLI demo outputs matched published files byte-for-byte. [Reproducibility record](docs/verification-2026-12-18.md) · [Demo artifacts](demo/)
+**Verified 2026-12-18:** 12/12 Python tests passed, the simulated UI state test passed, and all four CLI demo outputs matched published files byte-for-byte. [Reproducibility record](docs/verification-2026-12-18.md) · [Demo artifacts](demo/) · [View the generated Casting Book in your browser](https://ladyriley.github.io/riley-archive-of-becoming/experiences/rilium-cast/casting-book.html)
 
 ## 立即运行 / Quick start
 

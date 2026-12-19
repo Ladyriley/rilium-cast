@@ -2,7 +2,7 @@
 
 [![Cast checks](https://github.com/Ladyriley/rilium-cast/actions/workflows/cast-checks.yml/badge.svg?branch=main)](https://github.com/Ladyriley/rilium-cast/actions/workflows/cast-checks.yml) · [MIT License](LICENSE)
 
-**[Inspect live example](https://ladyriley.github.io/riley-archive-of-becoming/experiences/rilium-cast/casting-book.html) · [Download source ZIP](https://github.com/Ladyriley/rilium-cast/archive/refs/heads/main.zip) · [Report a bug](https://github.com/Ladyriley/rilium-cast/issues/new/choose) · [Contribute](CONTRIBUTING.md)**
+**[Try interactive Continuity Studio](https://ladyriley.github.io/riley-archive-of-becoming/experiences/rilium-cast/) · [Inspect live example](https://ladyriley.github.io/riley-archive-of-becoming/experiences/rilium-cast/casting-book.html) · [Download source ZIP](https://github.com/Ladyriley/rilium-cast/archive/refs/heads/main.zip) · [Report a bug](https://github.com/Ladyriley/rilium-cast/issues/new/choose) · [Contribute](CONTRIBUTING.md)**
 
 **原创虚拟演员资产工作台 / Original fictional cast workspace**
 
@@ -11,6 +11,10 @@
 From a script to structured character dossiers, shot prompts and a printable Casting Book. Runs offline with Python's standard library. No API key, runtime dependencies or paid calls. Independently implemented; no source code or assets from the referenced product are included.
 
 **Verified 2026-12-18:** 12/12 Python tests passed, the simulated UI state test passed, and all four CLI demo outputs matched published files byte-for-byte. [Reproducibility record](docs/verification-2026-12-18.md) · [Demo artifacts](demo/) · [View the generated Casting Book in your browser](https://ladyriley.github.io/riley-archive-of-becoming/experiences/rilium-cast/casting-book.html)
+
+## Try before installing / 无需安装在线体验
+
+**[Open Continuity Studio](https://ladyriley.github.io/riley-archive-of-becoming/experiences/rilium-cast/)**. Choose one of the original fictional adult characters, edit a candidate profile, inspect which identity anchors changed, try changing the wardrobe separately, generate a shot prompt and export a comparison JSON. No account, model integration or backend is required. The preview compares text fields and reports changes; it does not reproduce the Python identity fingerprint, parse scripts, or verify images/videos. Edits are temporary until refresh. The complete MIT-licensed local tool remains available below.
 
 ## 立即运行 / Quick start
 
